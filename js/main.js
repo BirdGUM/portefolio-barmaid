@@ -88,4 +88,4 @@ function initialiserFondCocktails() {
     actualiserPalette();
 }
 
-initialiserFondCocktails();
+initialiserFondCocktails(); 
